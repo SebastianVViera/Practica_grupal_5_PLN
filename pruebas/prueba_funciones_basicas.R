@@ -72,7 +72,7 @@ stopifnot(
 cat("[OK] obtener_vecinos()\n")
 
 # Prueba con el diccionario real
-ruta_real <- "datos/dic_es_completo_limpio.txt"
+ruta_real <- "datos/dic_es_limpio.txt"
 if (file.exists(ruta_real)) {
   dicc_real <- cargar_diccionario(ruta_real)
   stopifnot(length(dicc_real) > 0L, all(nzchar(dicc_real)))
@@ -93,3 +93,4 @@ if (file.exists(ruta_real)) {
 } else {
   cat("No se encontró", ruta_real, "; se omitió la prueba.\n")
 }
+
