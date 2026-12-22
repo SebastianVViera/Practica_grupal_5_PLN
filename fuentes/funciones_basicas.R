@@ -1,4 +1,4 @@
-cargar_diccionario <- function(ruta = "datos/dicc_es_completo_limpio.txt", longitud = NULL) {
+cargar_diccionario <- function(ruta = "datos/dicc_es_limpio.txt", longitud = NULL) {
   dicc <- readLines(ruta, encoding = "UTF-8", warn = FALSE)
   dicc <- dicc[nzchar(dicc)]
   
@@ -51,3 +51,4 @@ obtener_vecinos <- function(palabra, dicc) {
   
   candidatas[xor(es_anagrama, es_cambio)]
 }
+
